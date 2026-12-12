@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Replace https://kavineayan.github.io/SAKTHI_MOTORS-2016 with your final domain before submitting to Google Search Console -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://kavineayan.github.io/SAKTHI_MOTORS-2016/</loc>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://kavineayan.github.io/SAKTHI_MOTORS-2016/about.html</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://kavineayan.github.io/SAKTHI_MOTORS-2016/products.html</loc>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://kavineayan.github.io/SAKTHI_MOTORS-2016/product-details.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://kavineayan.github.io/SAKTHI_MOTORS-2016/services.html</loc>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://kavineayan.github.io/SAKTHI_MOTORS-2016/contact.html</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://kavineayan.github.io/SAKTHI_MOTORS-2016/privacy-policy.html</loc>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://kavineayan.github.io/SAKTHI_MOTORS-2016/terms.html</loc>
+    <priority>0.3</priority>
+  </url>
+</urlset>

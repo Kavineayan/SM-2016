@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Update with your live custom domain URL after deploying
+Sitemap: https://kavineayan.github.io/SAKTHI_MOTORS-2016/sitemap.xml

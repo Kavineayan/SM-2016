@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Motorcycle Details | Sakthi Motors Bajaj Chinnamanur</title>
+  <meta name="description" content="Explore verified technical specifications, features, and multi-angle gallery of Bajaj motorcycles at Sakthi Motors, Chinnamanur.">
+  <meta name="keywords" content="Bajaj Specifications, Sakthi Motors, Motorcycle Details, Bajaj Theni, Chinnamanur Dealership">
+  <meta name="author" content="Sakthi Motors">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src 'self' https://fonts.gstatic.com https://cdnjs.cloudflare.com data:; img-src 'self' data:; connect-src 'self' https://script.google.com https://script.googleusercontent.com; object-src 'none'; base-uri 'self'; form-action 'self';">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Motorcycle Details | Sakthi Motors Bajaj Dealership">
+  <meta property="og:description" content="Explore verified specifications and features of the Bajaj motorcycle range at Sakthi Motors.">
+  <meta property="og:image" content="assets/logo/sm-logo.svg">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/logo/sm-logo.svg">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Cinematic Intro Assets & Session Guard -->
+  <link rel="preload" as="image" href="assets/logo/sm-circle-logo.png">
+  <link rel="stylesheet" href="css/intro.css">
+  <script src="js/intro-guard.js"></script>
+</head>
+<body>
+  <script src="js/intro.js"></script>
+  <!-- Accessibility Skip Link -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Global Sticky Header -->
+  <header class="site-header">
+    <div class="container">
+      <nav class="navbar" aria-label="Main Navigation">
+        <a href="index.html" class="brand-logo" aria-label="Sakthi Motors Home">
+          <img src="assets/logo/sm-logo.svg" alt="Sakthi Motors Logo" width="240" height="54">
+        </a>
+
+        <ul class="nav-menu">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="products.html" class="nav-link active">Products</a></li>
+          <li><a href="services.html" class="nav-link">Services</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+
+        <button class="hamburger-btn" aria-label="Toggle mobile menu" aria-expanded="false">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-nav-drawer" aria-label="Mobile Navigation">
+    <div class="mobile-nav-header">
+      <img src="assets/logo/sm-logo.svg" alt="Sakthi Motors" width="180" height="40">
+      <button class="mobile-nav-close" aria-label="Close navigation menu">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+    </div>
+    <ul class="mobile-nav-links">
+      <li><a href="index.html" class="nav-link">Home</a></li>
+      <li><a href="about.html" class="nav-link">About</a></li>
+      <li><a href="products.html" class="nav-link active">Products</a></li>
+      <li><a href="services.html" class="nav-link">Services</a></li>
+      <li><a href="contact.html" class="nav-link">Contact</a></li>
+    </ul>
+    <div class="mobile-nav-footer">
+      <a href="contact.html" class="btn btn-primary" style="width: 100%;">
+        CONTACT DEALERSHIP
+      </a>
+      <a href="products.html" class="btn btn-outline-white" style="width: 100%; margin-top: 10px;">
+        VIEW ALL MOTORCYCLES
+      </a>
+    </div>
+  </div>
+
+  <main id="main-content">
+    <!-- Breadcrumb Header -->
+    <div style="padding-top: calc(var(--header-height) + 20px); background: var(--color-bg-light); border-bottom: 1px solid var(--color-border);">
+      <div class="container" style="padding-bottom: 16px;">
+        <a href="products.html" class="btn-link" style="display: inline-flex; align-items: center; gap: 8px; font-weight: 600; color: var(--color-primary);">
+          <i class="fa-solid fa-arrow-left"></i> BACK TO ALL MOTORCYCLES
+        </a>
+      </div>
+    </div>
+
+    <!-- Product Detail Container -->
+    <section class="section section-white" style="padding-top: 36px;" id="product-detail-view">
+      <div class="container">
+        <!-- Main Top Layout: 2 Columns on Desktop, Stacked on Mobile -->
+        <div class="product-detail-layout">
+          <!-- Left: Gallery & Angles -->
+          <div class="product-gallery-wrapper">
+            <div class="product-main-view">
+              <img id="detail-main-img" src="assets/images/vehicles/pulsar-ns200/main.webp" alt="Motorcycle Main View" width="700" height="450">
+            </div>
+            <div class="product-thumbs" id="detail-thumbs" aria-label="Vehicle Angle Thumbnails">
+              <!-- 4 View Thumbnails populated dynamically by script.js -->
+            </div>
+          </div>
+
+          <!-- Right: Details & Overview -->
+          <div class="product-info-panel">
+            <span class="product-badge" id="detail-category">PULSAR SERIES</span>
+            <h1 id="detail-title">
+              Pulsar NS200
+            </h1>
+            <p class="product-tagline" id="detail-tagline">
+              The Naked Streetfighter
+            </p>
+            <p class="product-description-text" id="detail-description">
+              Performance-focused naked streetfighter equipped with high-revving liquid-cooled DTS-i engine, inverted front suspension, and aggressive naked stance for street and highway agility.
+            </p>
+
+            <div class="detail-actions-group">
+              <div class="detail-actions-row">
+                <a href="contact.html" id="detail-contact-btn" class="btn btn-primary">
+                  CONTACT DEALERSHIP <i class="fa-solid fa-arrow-right"></i>
+                </a>
+                <a href="https://wa.me/919384946001?text=Hello%20SAKTHI%20MOTORS%2C%20I%20am%20interested%20in%20a%20Bajaj%20motorcycle.%20Please%20share%20the%20price%20and%20details." id="detail-whatsapp-btn" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">
+                  <i class="fa-brands fa-whatsapp"></i> WHATSAPP ENQUIRY
+                </a>
+              </div>
+              <div>
+                <a href="https://www.bajajauto.com/bikes" id="detail-more-details-btn" target="_blank" rel="noopener noreferrer" class="btn btn-outline" style="display: inline-flex; align-items: center; gap: 8px;">
+                  MORE DETAILS <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+              </div>
+            </div>
+
+            <div style="background: var(--color-bg-light); border-left: 4px solid var(--color-primary); padding: 14px 18px; border-radius: 0 var(--radius-sm) var(--radius-sm) 0;">
+              <p style="font-size: 0.88rem; color: var(--color-text-muted); margin: 0;">
+                <i class="fa-solid fa-circle-info" style="color: var(--color-primary); margin-right: 6px;"></i>
+                Visit our Sakthi Motors showroom in Chinnamanur to check available colors, seating posture, and on-road details in person.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Key Features Section -->
+        <div class="detail-section-box" style="margin-top: 48px;">
+          <h2 class="detail-section-title">
+            <i class="fa-solid fa-sliders"></i> KEY FEATURES
+          </h2>
+          <div class="features-grid" id="detail-features-grid">
+            <!-- Populated dynamically by script.js -->
+          </div>
+        </div>
+
+        <!-- Specifications Section -->
+        <div class="detail-section-box" style="margin-top: 36px;">
+          <h2 class="detail-section-title">
+            <i class="fa-solid fa-gauge-high"></i> SPECIFICATIONS
+          </h2>
+          <div class="specs-grid" id="detail-specs-grid">
+            <!-- Populated dynamically by script.js -->
+          </div>
+        </div>
+
+        <!-- Related Motorcycles Section -->
+        <div class="detail-section-box" id="related-motorcycles-section" style="margin-top: 48px;">
+          <h2 class="detail-section-title">
+            <i class="fa-solid fa-motorcycle"></i> RELATED MOTORCYCLES
+          </h2>
+          <div class="grid-3" id="related-motorcycles-grid" style="margin-top: 24px;">
+            <!-- Populated dynamically by script.js -->
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Global Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand-logo">
+            <img src="assets/logo/sm-logo.svg" alt="Sakthi Motors" width="220" height="50">
+          </a>
+          <p class="footer-tagline">Your Journey, Our Commitment</p>
+          <p class="footer-location-sub">Authorized Bajaj Motorcycle Dealership serving Chinnamanur and Theni district.</p>
+        </div>
+
+        <div>
+          <h3 class="footer-col-title">QUICK LINKS</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-col-title">SUPPORT</h3>
+          <ul class="footer-links">
+            <li><span>Genuine Spare Parts</span></li>
+            <li><span>Insurance Assistance</span></li>
+            <li><span>Finance Assistance</span></li>
+            <li><span>Customer Support</span></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-col-title">CONTACT</h3>
+          <ul class="footer-contact-list">
+            <li>
+              <i class="fa-solid fa-phone"></i>
+              <div>
+                <a href="tel:+919384946001">9384946001</a>, 
+                <a href="tel:+919384946002">9384946002</a>, 
+                <a href="tel:+919384946003">9384946003</a>
+              </div>
+            </li>
+            <li>
+              <i class="fa-brands fa-whatsapp"></i>
+              <div>WhatsApp: <a href="https://wa.me/919384946001" target="_blank" rel="noopener noreferrer">9384946001</a></div>
+            </li>
+            <li>
+              <i class="fa-solid fa-envelope"></i>
+              <a href="mailto:sakthimotors2016@gmail.com">sakthimotors2016@gmail.com</a>
+            </li>
+            <li>
+              <i class="fa-solid fa-location-dot"></i>
+              <a href="https://maps.app.goo.gl/SHc75NPwitBBK4tt9" target="_blank" rel="noopener noreferrer">Chinnamanur, Theni, Tamil Nadu</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>© 2016 SAKTHI MOTORS. ALL RIGHTS RESERVED.</div>
+        <div class="footer-bottom-links">
+          <a href="privacy-policy.html">Privacy Policy</a>
+          <a href="terms.html">Terms & Conditions</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Main JavaScript File -->
+  <script src="script.js" defer></script>
+  <!-- Prepared Anonymous Visitor Tracker (inactive until endpoint is configured) -->
+  <script src="js/visitor-tracker.js" defer></script>
+</body>
+</html>
