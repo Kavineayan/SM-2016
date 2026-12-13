@@ -34,7 +34,7 @@ const SERVICE_BOOKING_API = "https://script.google.com/macros/s/AKfycbxUfBWF4O7v
 const FORM_ENDPOINT = "https://script.google.com/macros/s/AKfycbxpZkXPbiar6433GolQCxacpNr5fOMQzACshYtoLVE7GVT8jDQQ2WA3skP7bVhDqmzENw/exec";
 
 // Google Apps Script Web App URL for Website Visitor Tracking
-const VISITOR_TRACKING_API = "https://script.google.com/macros/s/AKfycbzKO1IMoR-tEXsWQc8AxTPJkqv4ZCj2DuZbOflYyj03V2AbYVooZFptlmtMxdulVvm-jw/exec";
+const VISITOR_TRACKING_API = "https://script.google.com/macros/s/AKfycbzKO1IMoR-tEXsWQc8AxTPJkqv4ZCj2DuZbOflYyj03V2AbYVooZFptlmtMxdulVvm-";
 
 /* ==========================================================================
    2. CENTRALIZED VEHICLE DATASET (18 MODELS ACROSS 6 DISTINCT CATEGORIES)
